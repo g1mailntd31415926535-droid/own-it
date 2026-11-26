@@ -1,0 +1,52 @@
+{
+  "engine": "whisper.cpp",
+  "model": "small",
+  "device": "cpu",
+  "threads": 4,
+  "beam": 1,
+  "load_s": 0.99,
+  "warmup_s": 7.392,
+  "langs": {
+    "vi": {
+      "clips": 12,
+      "audio_s": 118.8,
+      "infer_s": 98.41,
+      "rtf": 0.8284,
+      "wer": 0.2215,
+      "cer": 0.0927,
+      "lid_acc_3s": null,
+      "examples": [
+        {
+          "ref": "một số loài động vật như voi và hươu cao cổ thường hay lại gần xe và chỉ với các dụng cụ bình thường chúng ta cũng sẽ quan sát một cách dễ dàng",
+          "hyp": "một số loài đậm vật như vôi và hỗ cầu cổ thường hay lại gặn xe và chỉ với các nhung cầu bình thường chúng ta cũng sẽ quan sát một cách dễ dàng"
+        },
+        {
+          "ref": "điện thoại vệ tinh nói chung không phải là sự thay thế cho điện thoại di động vì bạn phải ở ngoài trời và phải có tầm nhìn thông thoáng thẳng đến vệ tinh thì mới sử dụng được",
+          "hyp": "điện thoại vtin nói chung không phải là sự thế thế cho điện thoại di động vì bạn phải ở ngoài trời và có tầm nhìn thông thoáng thẳng đến vtin thì mới sử dụng được"
+        }
+      ]
+    },
+    "en": {
+      "clips": 12,
+      "audio_s": 95.5,
+      "infer_s": 88.13,
+      "rtf": 0.923,
+      "wer": 0.0783,
+      "cer": 0.0186,
+      "lid_acc_3s": null,
+      "examples": [
+        {
+          "ref": "when you call someone who is thousands of miles away you are using a satellite",
+          "hyp": "when you call someone who is thousands of miles away you are using a satellite"
+        },
+        {
+          "ref": "now widely available throughout the archipelago javanese cuisine features an array of simply seasoned dishes the predominant flavorings the javanese favor being peanuts chillies sugar especially javanese coconut sugar and various aromatic spices",
+          "hyp": "now widely available throughout the archi palago japanese cuisine features an array of simply seasoned dishes the predominant flavorings the japanese favor being peanuts chilies sugar especially japanese coconut sugar and various aromatic spices"
+        }
+      ]
+    }
+  },
+  "peak_rss_mb": 811,
+  "avg_cpu_pct": 376.7,
+  "wall_s": 195.7
+}

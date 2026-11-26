@@ -1,0 +1,212 @@
+{
+  "parallel_pairs": 149,
+  "threads": 2,
+  "runs": [
+    {
+      "backend": "opus-mt",
+      "direction": "en-vi",
+      "n": 149,
+      "load_s": 0.4,
+      "latency_mean_s": 0.272,
+      "latency_p90_s": 0.402,
+      "rss_delta_mb": 101,
+      "bleu": 34.62,
+      "chrf": 53.3,
+      "examples": [
+        {
+          "src": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+          "hyp": "Liên Hiệp Quốc cũng hy vọng hoàn tất một quỹ trợ giúp các quốc gia bị ảnh hưởng bởi sự nóng lên toàn cầu để đối phó với những tác động.",
+          "ref": "Liên Hiệp Quốc cũng hy vọng thông qua một khoản ngân sách để hỗ trợ các quốc gia đang chịu ảnh hưởng của sự nóng lên toàn cầu và chống chọi với tác động."
+        },
+        {
+          "src": "Soon, officers equipped with riot gear entered the yard and cornered the inmates with tear gas.",
+          "hyp": "Chẳng bao lâu sau, các sĩ quan trang bị vũ khí chống bạo động vào sân và dồn tù nhân vào chân tường bằng hơi cay.",
+          "ref": "Ngay sau đó các cảnh sát được trang bị công cụ chống bạo động tiến vào sân và dồn tù nhân vào góc bằng hơi cay."
+        }
+      ]
+    },
+    {
+      "backend": "opus-mt",
+      "direction": "vi-en",
+      "n": 149,
+      "load_s": 0.49,
+      "latency_mean_s": 0.211,
+      "latency_p90_s": 0.316,
+      "rss_delta_mb": 90,
+      "bleu": 24.87,
+      "chrf": 52.9,
+      "examples": [
+        {
+          "src": "Liên Hiệp Quốc cũng hy vọng thông qua một khoản ngân sách để hỗ trợ các quốc gia đang chịu ảnh hưởng của sự nóng lên toàn cầu và chống chọi với tác động.",
+          "hyp": "The United Nations also hope to pass on a budget to support countries that are under the influence of global warming and the resistance to impact.",
+          "ref": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts."
+        },
+        {
+          "src": "Ngay sau đó các cảnh sát được trang bị công cụ chống bạo động tiến vào sân và dồn tù nhân vào góc bằng hơi cay.",
+          "hyp": "The police were immediately equipped with anti-violent tools to enter the courtyard and place the prisoners in the corner with tear gas.",
+          "ref": "Soon, officers equipped with riot gear entered the yard and cornered the inmates with tear gas."
+        }
+      ]
+    },
+    {
+      "backend": "vinai",
+      "direction": "en-vi",
+      "n": 149,
+      "load_s": 8.96,
+      "latency_mean_s": 0.938,
+      "latency_p90_s": 1.423,
+      "rss_delta_mb": 676,
+      "bleu": 41.67,
+      "chrf": 58.74,
+      "examples": [
+        {
+          "src": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+          "hyp": "Hợp Quốc cũng hy vọng sẽ hoàn thành một quỹ để giúp các quốc gia bị ảnh hưởng bởi sự nóng lên toàn cầu đối phó với các tác động.",
+          "ref": "Liên Hiệp Quốc cũng hy vọng thông qua một khoản ngân sách để hỗ trợ các quốc gia đang chịu ảnh hưởng của sự nóng lên toàn cầu và chống chọi với tác động."
+        },
+        {
+          "src": "Soon, officers equipped with riot gear entered the yard and cornered the inmates with tear gas.",
+          "hyp": "sau đó, các sĩ quan được trang bị thiết bị chống bạo động đã vào sân và dồn các tù nhân vào góc bằng hơi cay.",
+          "ref": "Ngay sau đó các cảnh sát được trang bị công cụ chống bạo động tiến vào sân và dồn tù nhân vào góc bằng hơi cay."
+        }
+      ]
+    },
+    {
+      "backend": "vinai",
+      "direction": "vi-en",
+      "n": 149,
+      "load_s": 2.2,
+      "latency_mean_s": 0.853,
+      "latency_p90_s": 1.284,
+      "rss_delta_mb": 486,
+      "bleu": 35.28,
+      "chrf": 61.51,
+      "examples": [
+        {
+          "src": "Liên Hiệp Quốc cũng hy vọng thông qua một khoản ngân sách để hỗ trợ các quốc gia đang chịu ảnh hưởng của sự nóng lên toàn cầu và chống chọi với tác động.",
+          "hyp": "United Nations also hopes to pass a budget to support countries affected by global warming and cope with the impact.",
+          "ref": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts."
+        },
+        {
+          "src": "Ngay sau đó các cảnh sát được trang bị công cụ chống bạo động tiến vào sân và dồn tù nhân vào góc bằng hơi cay.",
+          "hyp": "on afterwards police equipped with riot gear entered the yard and cornered the prisoners with tear gas.",
+          "ref": "Soon, officers equipped with riot gear entered the yard and cornered the inmates with tear gas."
+        }
+      ]
+    }
+  ],
+  "terms": {
+    "opus-mt:en-vi": {
+      "plain": {
+        "terms": 18,
+        "kept": 6,
+        "rate": 0.333,
+        "outputs": [
+          "Chúng tôi đã cải thiện một mô hình ngôn ngữ lớn trên một bộ dữ liệu nhỏ để giảm phù hợp với.",
+          "Kiến trúc biến đổi dựa trên sự tự chủ thay vì tái phát.",
+          "Sự kết hợp với IN8 làm giảm trí nhớ và tăng tốc độ suy luận trên CPU.",
+          "Bộ mô tả phân chia dấu nhắc thành dấu hiệu trước khi tính toán các dấu nối.",
+          "Gradient descent cập nhật các tham số theo hướng làm giảm sự mất mát.",
+          "chatbot của chúng tôi sử dụng RAG với một cơ sở dữ liệu véc tơ và một Python API."
+        ]
+      },
+      "protected": {
+        "terms": 18,
+        "kept": 18,
+        "rate": 1.0,
+        "outputs": [
+          "Chúng tôi fine-tune một large language model trên một dataset nhỏ để giảm overfitting.",
+          "Kiến trúc transformer phụ thuộc vào self-attention thay vì tái phát.",
+          "Quantization đến INT8 làm giảm bộ nhớ và tăng tốc inference trên CPU.",
+          "Bộ phát tín hiệu chia prompt thành tokens trước khi tính embeddings.",
+          "Gradient descent cập nhật các tham số theo hướng làm giảm sự mất mát.",
+          "chatbot của chúng tôi sử dụng RAG với một cơ sở dữ liệu véc tơ và Python API."
+        ]
+      }
+    },
+    "opus-mt:vi-en": {
+      "plain": {
+        "terms": 14,
+        "kept": 9,
+        "rate": 0.643,
+        "outputs": [
+          "Today we're going to learn about machine learning and neural occupier.",
+          "Transformer model uses set-attation to process string token.",
+          "We need fine-tune large yuage model on GPU.",
+          "Overfitting happens when the school model is in training.",
+          "Application to call API via WebSvore for results inference.",
+          "gradient descent reduces the function loss after each epoch."
+        ]
+      },
+      "protected": {
+        "terms": 14,
+        "kept": 14,
+        "rate": 1.0,
+        "outputs": [
+          "Today we're going to learn about machine learning and neural network.",
+          "transformer model using self-attention to process token sequences.",
+          "We need fine-tune large language model on GPU.",
+          "Overfitting happens when the learning model is in dataset training.",
+          "Application to call API via WebSocket to get inference results.",
+          "Gradient descent reduces loss function after each epoch."
+        ]
+      }
+    },
+    "vinai:en-vi": {
+      "plain": {
+        "terms": 18,
+        "kept": 5,
+        "rate": 0.278,
+        "outputs": [
+          "tôi tinh chỉnh một mô hình ngôn ngữ lớn trên một bộ dữ liệu nhỏ để giảm sự quá mức.",
+          "trúc biến áp dựa trên sự tự chú ý thay vì tái phát.",
+          "lượng hóa thành INT8 làm giảm bộ nhớ và tăng tốc độ suy luận trên CPU.",
+          "kenizer chia dấu nhắc thành các token trước khi tính toán các nhúng.",
+          "ient descent cập nhật các tham số theo hướng làm giảm tổn thất.",
+          "bot của chúng tôi sử dụng RAG với cơ sở dữ liệu vector và Python API."
+        ]
+      },
+      "protected": {
+        "terms": 18,
+        "kept": 15,
+        "rate": 0.833,
+        "outputs": [
+          "tôi fine-tune một large language model trên một dataset nhỏ để giảm overfitting.",
+          "trúc transformer dựa vào self-attention thay vì tái phát.",
+          "0X đến INT8 làm giảm bộ nhớ và tăng tốc inference trên CPU.",
+          "kenizer chia prompt thành tokens trước khi tính toán embeddings.",
+          "0X cập nhật các tham số theo hướng làm giảm tổn thất.",
+          "0X của chúng tôi sử dụng RAG với cơ sở dữ liệu vector và Python API."
+        ]
+      }
+    },
+    "vinai:vi-en": {
+      "plain": {
+        "terms": 14,
+        "kept": 12,
+        "rate": 0.857,
+        "outputs": [
+          "we're going to learn about machine learning and neural networks.",
+          "transformer model uses self-attention to process the token chain.",
+          "need the fine-tune large language model on the GPU.",
+          "fitting occurs when the learning model relyes on training datasets.",
+          "application calls the API via WebSocket to receive inference results.",
+          "ient descent helps reduce loss function after each epoch."
+        ]
+      },
+      "protected": {
+        "terms": 14,
+        "kept": 12,
+        "rate": 0.857,
+        "outputs": [
+          "we're going to learn about machine learning and neural network.",
+          "transformer model uses self-attention to process the token sequence.",
+          "need fine-tune large language model over GPU.",
+          "0X occurs when the learning model belongs to dataset training.",
+          "app calls API through WebSocket to get inference results.",
+          "0X helps reduce the loss function after each epoch."
+        ]
+      }
+    }
+  }
+}

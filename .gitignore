@@ -1,0 +1,23 @@
+.venv/
+.venv-wlk/
+models/
+data/
+transcripts/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+benchmarks/results/*.tmp
+.env
+.env.*
+!.env.example
+# local tooling / caches / personal
+.claude/
+*.tsbuildinfo
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+node_modules/

@@ -1,0 +1,49 @@
+{
+  "engine": "faster-whisper",
+  "model": "pho-base",
+  "device": "cpu",
+  "threads": 4,
+  "beam": 1,
+  "load_s": 1.09,
+  "warmup_s": 2.962,
+  "langs": {
+    "vi": {
+      "clips": 40,
+      "audio_s": 462.5,
+      "infer_s": 247.35,
+      "rtf": 0.5348,
+      "wer": 0.6343,
+      "cer": 0.5933,
+      "lid_acc_3s": 1.0,
+      "examples": [
+        {
+          "ref": "một số loài động vật như voi và hươu cao cổ thường hay lại gần xe và chỉ với các dụng cụ bình thường chúng ta cũng sẽ quan sát một cách dễ dàng",
+          "hyp": "loài động vật như voi và hươu cao cổ thường hay lợi dạt xe và chỉ với các nhuộm cầu bình thường chúng ta cũng sẽ quan sát một cách dễ dàng trình tăng trưởng tốt hơn"
+        },
+        {
+          "ref": "điện thoại vệ tinh nói chung không phải là sự thay thế cho điện thoại di động vì bạn phải ở ngoài trời và phải có tầm nhìn thông thoáng thẳng đến vệ tinh thì mới sử dụng được",
+          "hyp": "tựa vào tinh nói chung không phải là sự thay thế cho điện thoại di động vì bạn phải ở ngoài trời và có tầm nhìn thông thoáng thẳng vệ tinh thì máy sử dụng được tương đương nhiên với hai khuynh hướng vô sản"
+        }
+      ]
+    },
+    "en": {
+      "clips": 40,
+      "audio_s": 354.0,
+      "infer_s": 204.66,
+      "rtf": 0.5782,
+      "wer": 1.3762,
+      "cer": 0.9338,
+      "lid_acc_3s": 0.0,
+      "examples": [
+        {
+          "ref": "when you call someone who is thousands of miles away you are using a satellite",
+          "hyp": "applications in mọi nữ do ghi lại hiện thực tại các nước duyên dành is soát ở bẫy ga trong the trát nhân"
+        },
+        {
+          "ref": "now widely available throughout the archipelago javanese cuisine features an array of simply seasoned dishes the predominant flavorings the javanese favor being peanuts chillies sugar especially javanese coconut sugar and various aromatic spices",
+          "hyp": "lto be vay lập it thưa rao tàu kim lạc gâu jazz fanpage của jeans phil jones phen áo ren sang phil jones dícan díc đến premier league rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn r sinh việt ở roma roma roma roma rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn rn r"
+        }
+      ]
+    }
+  }
+}

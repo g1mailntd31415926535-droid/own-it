@@ -1,0 +1,52 @@
+{
+  "engine": "faster-whisper",
+  "model": "tiny",
+  "device": "cpu",
+  "threads": 4,
+  "beam": 1,
+  "load_s": 24.33,
+  "warmup_s": 1.255,
+  "langs": {
+    "vi": {
+      "clips": 40,
+      "audio_s": 462.5,
+      "infer_s": 49.62,
+      "rtf": 0.1073,
+      "wer": 0.5962,
+      "cer": 0.3107,
+      "lid_acc_3s": 0.925,
+      "examples": [
+        {
+          "ref": "một số loài động vật như voi và hươu cao cổ thường hay lại gần xe và chỉ với các dụng cụ bình thường chúng ta cũng sẽ quan sát một cách dễ dàng",
+          "hyp": "mọc sốt lời đầm vọc như vôi và hỗ cấu cấu thường hay là dàng xe và chỉ với cách nhóm cấu bên thường chúng ta cũng sẽ quên xe mọc cách gì dành"
+        },
+        {
+          "ref": "điện thoại vệ tinh nói chung không phải là sự thay thế cho điện thoại di động vì bạn phải ở ngoài trời và phải có tầm nhìn thông thoáng thẳng đến vệ tinh thì mới sử dụng được",
+          "hyp": "điện thoại vừa tin nó chung không phải là sự thay thay cho điện thoại gì đóng vì bằng phải áng ngoài trài và có tầm nhìn thống tháng tháng đến vừa tin thế mấy xí dụng được"
+        }
+      ]
+    },
+    "en": {
+      "clips": 40,
+      "audio_s": 354.0,
+      "infer_s": 41.57,
+      "rtf": 0.1174,
+      "wer": 0.1335,
+      "cer": 0.0563,
+      "lid_acc_3s": 1.0,
+      "examples": [
+        {
+          "ref": "when you call someone who is thousands of miles away you are using a satellite",
+          "hyp": "when you call someone who is thousands of miles away you're using a satellite"
+        },
+        {
+          "ref": "now widely available throughout the archipelago javanese cuisine features an array of simply seasoned dishes the predominant flavorings the javanese favor being peanuts chillies sugar especially javanese coconut sugar and various aromatic spices",
+          "hyp": "now widely available throughout the archaeopalago japanese cuisine features in a ray of simply seasoned dishes the predominant flavorings the japanese favorite being peanut chili sugar especially japanese coconut sugar and various aromatic spices"
+        }
+      ]
+    }
+  },
+  "peak_rss_mb": 231,
+  "avg_cpu_pct": 318.4,
+  "wall_s": 180.9
+}

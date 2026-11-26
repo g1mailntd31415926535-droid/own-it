@@ -1,0 +1,76 @@
+{
+  "scenario": "vi",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "vi",
+  "final_asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "final_pass": {
+    "done": 10,
+    "fallbacks": 0,
+    "backlog": 0,
+    "rtf": 0.39
+  },
+  "segment_sources": {
+    "stream": 0,
+    "final": 15,
+    "draft": 0
+  },
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true,
+    "preview_min_interval_s": 0.0
+  },
+  "audio_s": 111.9,
+  "feed_wall_s": 112.0,
+  "time_to_first_text_s": 4.87,
+  "latency": {
+    "provisional_p50": 5.718,
+    "provisional_p90": 8.892,
+    "final_p50": 14.853,
+    "final_p90": 20.426,
+    "first_provisional_s": 3.369
+  },
+  "rtf": 0.975,
+  "decodes": 36,
+  "segment_end_to_final_p50": 11.75,
+  "segment_end_to_final_p90": 17.326,
+  "wer": 0.2292,
+  "cer": 0.1115,
+  "segments": 15,
+  "segment_languages": {
+    "vi": 15
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.298,
+  "translation_latency_p90": 0.473,
+  "translations": 15,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1694,
+  "avg_cpu_pct": 433.5,
+  "errors": 0,
+  "sample_hyp": "Lúc đầu trang phục chịu ảnh hưởng năng nề của nền văn hóa, Bi xan tin ở phía đông. Điều lệ cần có sự nhất chí từ các các ban trước khi sửa đổi và các ban xem nhạc chính nguyên Trung ương đến mức, đại diện ban thường xuyên ván mạng. Bạn báo cáo mở đầu bằng biện hộ châu cục. Chân lượng mở và tạo lập sự đồng thuận của Hoa Kỳ về chính sách đối với Trung Đồng. Nó sử dụng công nghệ vệ tinh cơ sở trái ng",
+  "sample_translations": [
+    "At first, dress was influenced by the power of culture, Bisyan in the east.",
+    "The rules needed to be unanimous before the modifications and the band saw the original music so much that its representatives were frequently online.",
+    "You report starting with the European defense."
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "chat_hello_cold": {
+    "ttft_s": 4.94,
+    "total_s": 5.51,
+    "chars": 34,
+    "timing": {
+      "wall_s": 5.51,
+      "ttft_s": 4.94,
+      "load_s": 3.34,
+      "prompt_tokens": 127,
+      "prompt_s": 1.59,
+      "gen_tokens": 10,
+      "gen_s": 0.57,
+      "tok_per_s": 17.6
+    },
+    "provider": "ollama"
+  },
+  "chat_hello_warm": {
+    "ttft_s": 0.07,
+    "total_s": 0.63,
+    "chars": 34,
+    "timing": {
+      "wall_s": 0.63,
+      "ttft_s": 0.07,
+      "load_s": 0.01,
+      "prompt_tokens": 127,
+      "prompt_s": 0.06,
+      "gen_tokens": 10,
+      "gen_s": 0.56,
+      "tok_per_s": 17.9
+    },
+    "provider": "ollama"
+  },
+  "chat_hello_with_transcript": {
+    "ttft_s": 0.09,
+    "total_s": 0.64,
+    "chars": 34,
+    "timing": {
+      "wall_s": 0.64,
+      "ttft_s": 0.09,
+      "load_s": 0.01,
+      "prompt_tokens": 127,
+      "prompt_s": 0.07,
+      "gen_tokens": 10,
+      "gen_s": 0.56,
+      "tok_per_s": 18.0
+    },
+    "provider": "ollama"
+  },
+  "chat_about_recording": {
+    "ttft_s": 3.31,
+    "total_s": 5.75,
+    "chars": 188,
+    "timing": {
+      "wall_s": 5.75,
+      "ttft_s": 3.31,
+      "load_s": 0.0,
+      "prompt_tokens": 381,
+      "prompt_s": 3.29,
+      "gen_tokens": 36,
+      "gen_s": 2.45,
+      "tok_per_s": 14.7
+    },
+    "provider": "ollama"
+  },
+  "plan_during_presentation": {
+    "total_s": 13.21,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 13.2,
+    "timing": {
+      "wall_s": 13.2,
+      "ttft_s": null,
+      "load_s": 0.0,
+      "prompt_tokens": 319,
+      "prompt_s": 4.29,
+      "gen_tokens": 146,
+      "gen_s": 8.88,
+      "tok_per_s": 16.4
+    },
+    "queue_s": 0.0,
+    "plan": {
+      "claims": [
+        "A model with high training accuracy is always overfitting",
+        "Regularization always improves the accuracy of every model"
+      ],
+      "misconceptions": [
+        "A model with high training accuracy is always overfitting"
+      ],
+      "gaps": [
+        "The role of regularization in improving model performance"
+      ],
+      "objectives": [
+        "Test the learner's understanding of when a model is overfitting",
+        "Evaluate the learner's grasp of regularization's effectiveness",
+        "Probe the learner's reasoning about the necessity of regularization",
+        "Examine the learner's ability to distinguish between different methods for reducing overfitting"
+      ]
+    }
+  },
+  "defense_q1": {
+    "total_s": 10.16,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 10.16,
+    "timing": {
+      "wall_s": 10.16,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 541,
+      "prompt_s": 4.49,
+      "gen_tokens": 66,
+      "gen_s": 5.63,
+      "tok_per_s": 11.7
+    },
+    "queue_s": 0.0,
+    "similar_retry": false,
+    "assigned_objective": "Probe this misconception: A model with high training accuracy is always overfitting",
+    "question": "Is a model with high training accuracy always overfitting? Why or why not?"
+  },
+  "defense_q2": {
+    "total_s": 14.36,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 14.35,
+    "timing": {
+      "wall_s": 14.35,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 647,
+      "prompt_s": 7.87,
+      "gen_tokens": 71,
+      "gen_s": 6.44,
+      "tok_per_s": 11.0
+    },
+    "queue_s": 0.0,
+    "similar_retry": false,
+    "assigned_objective": "Test: Evaluate the learner's grasp of regularization's effectiveness",
+    "question": "Does regularization always improve the accuracy of every model? When might regularization not be effective in improving model performance? Explain."
+  },
+  "evaluation": {
+    "total_s": 96.69,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 96.69,
+    "timing": {
+      "wall_s": 96.69,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 718,
+      "prompt_s": 9.58,
+      "gen_tokens": 682,
+      "gen_s": 87.06,
+      "tok_per_s": 7.8
+    },
+    "queue_s": 0.0,
+    "overall": null
+  }
+}

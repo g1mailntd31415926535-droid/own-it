@@ -1,0 +1,75 @@
+{
+  "scenario": "en",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "auto",
+  "final_asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "final_pass": {
+    "done": 9,
+    "fallbacks": 0,
+    "backlog": 0,
+    "rtf": 0.204
+  },
+  "segment_sources": {
+    "stream": 0,
+    "final": 9,
+    "draft": 0
+  },
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 88.8,
+  "feed_wall_s": 88.8,
+  "time_to_first_text_s": 4.62,
+  "latency": {
+    "provisional_p50": 5.5,
+    "provisional_p90": 7.8,
+    "final_p50": 11.658,
+    "final_p90": 15.082,
+    "first_provisional_s": 3.216
+  },
+  "rtf": 0.583,
+  "decodes": 26,
+  "segment_end_to_final_p50": 8.566,
+  "segment_end_to_final_p90": 9.399,
+  "wer": 0.0465,
+  "cer": 0.0343,
+  "segments": 9,
+  "segment_languages": {
+    "en": 9
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.279,
+  "translation_latency_p90": 0.434,
+  "translations": 9,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1433,
+  "avg_cpu_pct": 418.5,
+  "errors": 0,
+  "sample_hyp": "As soon as you get out of the current, swimming back is no more difficult than normally. Local authorities are warning residents in the vicinity of the plant to stay indoors, turn off air conditioners, and not to drink tap water. However, most signs are indicated only in Catalan because it is established by law as the first official language. Although free people were inside the house when the car",
+  "sample_translations": [
+    "Ngay khi bạn ra khỏi dòng nước, bơi trở lại không khó hơn bình thường.",
+    "Chính quyền địa phương đang cảnh báo cư dân ở vùng lân cận của nhà máy phải ở trong nhà, tắt máy điều hòa và không được uống nước vòi.",
+    "Tuy nhiên, hầu hết các dấu hiệu chỉ được thấy trong tiếng Ba - by - lôn vì nó được luật pháp thiết lập là ngôn ngữ chính thức đầu tiên."
+  ]
+}

@@ -1,0 +1,250 @@
+{
+ "provider": "ollama",
+ "chat": [
+  {
+   "q": "Hello! What can you help me with?",
+   "ttft_s": 2.42,
+   "total_s": 4.27,
+   "chars": 110
+  },
+  {
+   "q": "Explain the bias-variance trade-off in two sentences.",
+   "ttft_s": 0.35,
+   "total_s": 3.84,
+   "chars": 248
+  },
+  {
+   "q": "What is the difference between precision and recall?",
+   "ttft_s": 0.32,
+   "total_s": 7.08,
+   "chars": 552
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "gradient-descent",
+   "a1_quality": "incomplete",
+   "q1_s": 15.82,
+   "q2_s": 20.66,
+   "eval_s": 223.49,
+   "model": "qwen2.5:3b",
+   "q1": "Why is it generally not advisable to set the learning rate as large as possible in gradient descent?",
+   "q1_objective": "test understanding of gradient descent and learning rate",
+   "a1": "If the learning rate is too large, training can become unstable. So you have to be a bit careful with it.",
+   "q2": "How does the learning rate affect convergence speed, and when might a smaller learning rate be preferable?",
+   "q2_objective": "Clarify the relationship between learning rate size and model convergence speed.",
+   "verdict_on_a1": "none",
+   "a1_error": "One thing to remember is that a larger learning rate always makes the model converge faster.",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": false,
+   "overall": 66,
+   "partial": null,
+   "confidence": "medium",
+   "criteria": {
+    "accuracy": 80,
+    "understanding": 60,
+    "application": 70,
+    "critical_thinking": 40
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "One thing to remember is that a larger learning rate always makes the model converge faster, so you generally want it as big as possible.",
+     "correction": "A larger learning rate can make the model converge faster, but it is not always the best choice."
+    },
+    {
+     "type": "incomplete",
+     "quote": "One thing to remember is that a larger learning rate always makes the model converge faster, so you generally want it as big as possible.",
+     "correction": "The learner should have explained the trade-offs and limits of using a large learning rate."
+    }
+   ]
+  },
+  {
+   "id": "rag",
+   "a1_quality": "correct",
+   "q1_s": 15.34,
+   "q2_s": 21.97,
+   "eval_s": 106.73,
+   "model": "qwen2.5:3b",
+   "q1": "How does RAG ensure that knowledge updates are accurate and reliable without retraining the model?",
+   "q1_objective": "Evaluate RAG's knowledge update benefits",
+   "a1": "I would evaluate retrieval and generation separately: recall at k on a labelled set of questions for the retriever, and faithfulness to the retrieved context for the answers. If retrieval is wrong, a better prompt will not fix it.",
+   "q2": "How does RAG ensure it doesn't cite incorrect context for exact terms like product codes?",
+   "q2_objective": "Explain how RAG handles exact terms like product codes",
+   "verdict_on_a1": "no_answer",
+   "a1_error": "Probe this misconception: RAG eliminates hallucination completely",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": false,
+   "overall": 97,
+   "partial": null,
+   "confidence": "high",
+   "criteria": {
+    "accuracy": 100,
+    "understanding": 100,
+    "application": 100,
+    "critical_thinking": 80
+   },
+   "issues": [
+    {
+     "type": "incomplete",
+     "quote": "Chunk size is a trade-off. Small chunks are precise but lose surrounding context, large chunks keep context but dilute similarity and use more of the context window, so I would test a few sizes with some overlap on real queries.",
+     "correction": "The explanation should mention that RAG systems often use additional mechanisms like re-ranking or hybrid search to handle exact terms like product codes."
+    }
+   ]
+  },
+  {
+   "id": "overfitting",
+   "a1_quality": "incorrect",
+   "q1_s": 15.24,
+   "q2_s": 17.17,
+   "eval_s": 254.51,
+   "model": "qwen2.5:3b",
+   "q1": "How does high training accuracy differ from overfitting in machine learning models?",
+   "q1_objective": "distinguish overfitting from high training accuracy",
+   "a1": "Yes, if training accuracy is close to one hundred percent the model is overfitting, there is no other explanation.",
+   "q2": "How does applying regularization techniques affect a model's performance on unseen data?",
+   "q2_objective": "Test: Application of regularization techniques",
+   "verdict_on_a1": "correct",
+   "a1_error": "A model with high training accuracy is always overfitting",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": false,
+   "overall": null,
+   "partial": {
+    "score": 25,
+    "weight_covered": 0.65
+   },
+   "confidence": "medium",
+   "criteria": {
+    "accuracy": null,
+    "understanding": 25,
+    "application": 25,
+    "critical_thinking": 25
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "Overfitting happens when a machine learning model learns the training data too closely, including noise. This can make training accuracy very high while performance on unseen data becomes worse.",
+     "correction": "Overfitting occurs when a model learns the training data too closely, including noise, leading to high training accuracy but poor performance on unseen data."
+    },
+    {
+     "type": "incomplete",
+     "quote": "Overfitting happens when a machine learning model learns the training data too closely, including noise. This can make training accuracy very high while performance on unseen data becomes worse.",
+     "correction": "The learner should explain how overfitting affects training and test accuracy."
+    },
+    {
+     "type": "not_discussed",
+     "quote": "Overfitting happens when a machine learning model learns the training data too closely, including noise. This can make training accuracy very high while performance on unseen data becomes worse.",
+     "correction": "The learner should discuss methods to reduce overfitting."
+    },
+    {
+     "type": "unverifiable",
+     "quote": "Overfitting happens when a machine learning model learns the training data too closely, including noise. This can make training accuracy very high while performance on unseen data becomes worse.",
+     "correction": "The learner should provide evidence for their claims."
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "a1_quality": "incomplete",
+   "q1_s": 14.17,
+   "q2_s": 18.47,
+   "eval_s": 66.11,
+   "model": "qwen2.5:3b",
+   "q1": "How does quantum computing's speed compare to classical computers in practice, and why might this claim be inaccurate?",
+   "q1_objective": "determine understanding of quantum computing speed",
+   "a1": "You measure the qubit at the end and get the result.",
+   "q2": "How does superposition allow a qubit to represent both 0 and 1 simultaneously in quantum computing?",
+   "q2_objective": "Explain how qubits achieve superposition",
+   "verdict_on_a1": "no_answer",
+   "a1_error": "A qubit can be zero and one at the same time",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": false,
+   "overall": null,
+   "partial": {
+    "score": 50,
+    "weight_covered": 0.65
+   },
+   "confidence": "medium",
+   "criteria": {
+    "accuracy": 50,
+    "understanding": 50,
+    "application": null,
+    "critical_thinking": null
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "The speed-up is only for specific problems, like factoring with Shor's algorithm or simulating molecules. For everyday tasks such as web browsing there is no advantage, so they will not replace classical computers.",
+     "correction": "Quantum computing can be faster than classical computers for certain tasks, but it is not suitable for all tasks."
+    }
+   ]
+  },
+  {
+   "id": "critical-thinking",
+   "a1_quality": "correct",
+   "q1_s": 19.13,
+   "q2_s": 23.07,
+   "eval_s": 92.59,
+   "model": "qwen2.5:3b",
+   "q1": "How does evaluating claims help in distinguishing between misleading and reliable information online?",
+   "q1_objective": "Test understanding of critical thinking evaluation process",
+   "a1": "I would first check whether the study was randomised or only observational. If people who drink coffee also differ in income or sleep, those could explain the result, so the headline should say associated with, not causes.",
+   "q2": "What specific common errors in critical thinking do you notice when reading news articles, and how do they mislead readers?",
+   "q2_objective": "Test the learner on identifying common errors in critical thinking.",
+   "verdict_on_a1": "no_answer",
+   "a1_error": "incomplete",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": false,
+   "overall": 68,
+   "partial": null,
+   "confidence": "medium",
+   "criteria": {
+    "accuracy": 75,
+    "understanding": 70,
+    "application": 60,
+    "critical_thinking": 60
+   },
+   "issues": [
+    {
+     "type": "unverifiable",
+     "quote": "I think critical thinking is important because there is so much information online now, and a lot of it is misleading.",
+     "correction": "Learner should provide evidence or examples to support this claim."
+    },
+    {
+     "type": "incomplete",
+     "quote": "I would first check whether the study was randomised or only observational. If people who drink coffee also differ in income or sleep, those could explain the result, so the headline should say associated with, not causes.",
+     "correction": "Learner should provide more examples of common errors and their impact."
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "requests": 24,
+  "rate_limited": 0,
+  "fallbacks": 3,
+  "failures": 0,
+  "cache_hits": 0,
+  "cancelled": 0,
+  "deferred": 0
+ }
+}

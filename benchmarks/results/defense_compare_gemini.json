@@ -1,0 +1,234 @@
+{
+ "provider": "gemini",
+ "chat": [
+  {
+   "q": "Hello! What can you help me with?",
+   "ttft_s": 2.48,
+   "total_s": 2.68,
+   "chars": 431
+  },
+  {
+   "q": "Explain the bias-variance trade-off in two sentences.",
+   "ttft_s": 8.17,
+   "total_s": 8.22,
+   "chars": 313
+  },
+  {
+   "q": "What is the difference between precision and recall?",
+   "ttft_s": 16.01,
+   "total_s": 16.6,
+   "chars": 1006
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "gradient-descent",
+   "a1_quality": "incomplete",
+   "q1_s": 9.28,
+   "q2_s": 2.93,
+   "eval_s": 6.31,
+   "model": "gemini-3.1-flash-lite",
+   "q1": "What specifically happens to the training process if you set the learning rate too large?",
+   "q1_objective": "Probe risks of excessively high learning rates",
+   "a1": "If the learning rate is too large, training can become unstable. So you have to be a bit careful with it.",
+   "q2": "How does the convergence behavior of full-batch gradient descent differ from stochastic gradient descent when approaching a local minimum?",
+   "q2_objective": "Compare batch vs stochastic gradient descent convergence",
+   "verdict_on_a1": "incomplete",
+   "a1_error": "failed to explain the mechanism of divergence",
+   "q2_builds_on": "training can become unstable",
+   "responds_to_answer": true,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": true,
+   "overall": 87,
+   "partial": null,
+   "confidence": "high",
+   "criteria": {
+    "accuracy": 80,
+    "understanding": 90,
+    "application": 95,
+    "critical_thinking": 85
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "a larger learning rate always makes the model converge faster, so you generally want it as big as possible",
+     "correction": "The learning rate must be tuned; too large leads to instability, while too small leads to slow convergence."
+    }
+   ]
+  },
+  {
+   "id": "rag",
+   "a1_quality": "correct",
+   "q1_s": 12.31,
+   "q2_s": 4.26,
+   "eval_s": 3.68,
+   "model": "gemini-3.1-flash-lite",
+   "q1": "How would you determine the optimal chunk size to balance providing enough context versus preventing the model from becoming overwhelmed by irrelevant information?",
+   "q1_objective": "Analyze how chunking strategies impact retrieval precision",
+   "a1": "I would evaluate retrieval and generation separately: recall at k on a labelled set of questions for the retriever, and faithfulness to the retrieved context for the answers. If retrieval is wrong, a better prompt will not fix it.",
+   "q2": "If the retrieved context contains the correct answer, what specific internal model behaviors or limitations might still cause the LLM to generate a hallucination instead of relying on that context?",
+   "q2_objective": "Analyze why RAG fails to eliminate hallucinations entirely",
+   "verdict_on_a1": "correct",
+   "a1_error": "",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": false,
+   "q2_repeats_q1": false,
+   "plan_before_q1": true,
+   "overall": 89,
+   "partial": null,
+   "confidence": "high",
+   "criteria": {
+    "accuracy": 95,
+    "understanding": 90,
+    "application": 85,
+    "critical_thinking": 80
+   },
+   "issues": [
+    {
+     "type": "incomplete",
+     "quote": "",
+     "correction": "A1 should address chunk size trade-offs; A2 should address LLM failure modes like 'lost in the middle' or context bias."
+    }
+   ]
+  },
+  {
+   "id": "overfitting",
+   "a1_quality": "incorrect",
+   "q1_s": 9.14,
+   "q2_s": 12.17,
+   "eval_s": 6.72,
+   "model": "gemini-3.1-flash-lite",
+   "q1": "Can you think of a scenario where a model achieves very high training accuracy on clean data without overfitting?",
+   "q1_objective": "Differentiate between high accuracy and overfitting.",
+   "a1": "Yes, if training accuracy is close to one hundred percent the model is overfitting, there is no other explanation.",
+   "q2": "Can you think of a situation where adding strong regularization actually hurts a model's performance on unseen data instead of improving it?",
+   "q2_objective": "Explain when regularization might decrease model performance.",
+   "verdict_on_a1": "incorrect",
+   "a1_error": "claimed high training accuracy always means overfitting",
+   "q2_builds_on": "if training accuracy is close to one hundred percent the model is overfitting, there is no other explanation",
+   "responds_to_answer": true,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": true,
+   "overall": 66,
+   "partial": null,
+   "confidence": "high",
+   "criteria": {
+    "accuracy": 60,
+    "understanding": 70,
+    "application": 80,
+    "critical_thinking": 50
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "I think a model with high training accuracy is always overfitting",
+     "correction": "High training accuracy is a necessary but not sufficient condition for overfitting."
+    },
+    {
+     "type": "incorrect",
+     "quote": "regularization always improves the accuracy of every model",
+     "correction": "Regularization improves generalization only when tuned correctly; too much leads to underfitting."
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "a1_quality": "incomplete",
+   "q1_s": 4.43,
+   "q2_s": 2.55,
+   "eval_s": 3.82,
+   "model": "gemini-3.1-flash-lite",
+   "q1": "If a quantum computer explores all possibilities simultaneously, why can't we simply use it to solve every computational problem faster than a classical machine?",
+   "q1_objective": "Distinguish quantum parallelism from universal speedup",
+   "a1": "You measure the qubit at the end and get the result.",
+   "q2": "If quantum computers can process all possibilities at once, why would a simple task like word processing or browsing the web not benefit from this speed?",
+   "q2_objective": "Explain why quantum computers are not faster for all tasks",
+   "verdict_on_a1": "incomplete",
+   "a1_error": "failed to explain why speedup is limited to specific algorithms",
+   "q2_builds_on": "You measure the qubit at the end and get the result.",
+   "responds_to_answer": true,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": true,
+   "overall": 66,
+   "partial": null,
+   "confidence": "high",
+   "criteria": {
+    "accuracy": 70,
+    "understanding": 60,
+    "application": 80,
+    "critical_thinking": 50
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "a quantum computer can try all possible answers at once, so it will be much faster than classical computers for basically everything",
+     "correction": "Quantum computers use interference to amplify correct answers for specific algorithms, not universal parallel processing."
+    },
+    {
+     "type": "incorrect",
+     "quote": "I think in a few years they will replace normal computers",
+     "correction": "Quantum computers will likely function as specialized accelerators for specific tasks, not general-purpose replacements."
+    }
+   ]
+  },
+  {
+   "id": "critical-thinking",
+   "a1_quality": "correct",
+   "q1_s": 13.12,
+   "q2_s": 2.43,
+   "eval_s": 3.96,
+   "model": "gemini-3.1-flash-lite",
+   "q1": "If a study finds ice cream sales and shark attacks rise together, how would you determine if one causes the other?",
+   "q1_objective": "Differentiate between correlation and causation in a provided dataset",
+   "a1": "I would first check whether the study was randomised or only observational. If people who drink coffee also differ in income or sleep, those could explain the result, so the headline should say associated with, not causes.",
+   "q2": "If a politician argues that a new climate policy is invalid solely because the scientist who proposed it has previously been arrested for trespassing, what specific logical fallacy is being committed?",
+   "q2_objective": "Identify a logical fallacy within a complex argumentative text.",
+   "verdict_on_a1": "correct",
+   "a1_error": "",
+   "q2_builds_on": "",
+   "responds_to_answer": false,
+   "similar_retry": false,
+   "semantic_check": null,
+   "q2_repeats_q1": false,
+   "plan_before_q1": true,
+   "overall": 84,
+   "partial": null,
+   "confidence": "high",
+   "criteria": {
+    "accuracy": 90,
+    "understanding": 85,
+    "application": 80,
+    "critical_thinking": 75
+   },
+   "issues": [
+    {
+     "type": "incorrect",
+     "quote": "If people who drink coffee also differ in income or sleep",
+     "correction": "The learner should have addressed the confounding variable (temperature) related to ice cream and shark attacks."
+    },
+    {
+     "type": "not_discussed",
+     "quote": "",
+     "correction": "Explicitly name the 'ad hominem' fallacy when describing an attack on the person."
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "requests": 24,
+  "rate_limited": 0,
+  "fallbacks": 0,
+  "failures": 0,
+  "cache_hits": 0,
+  "cancelled": 0,
+  "deferred": 0
+ }
+}

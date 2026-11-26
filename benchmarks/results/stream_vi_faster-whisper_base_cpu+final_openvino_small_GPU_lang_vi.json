@@ -1,0 +1,75 @@
+{
+  "scenario": "vi",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "vi",
+  "final_asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "final_pass": {
+    "done": 11,
+    "fallbacks": 0,
+    "backlog": 0,
+    "rtf": 0.269
+  },
+  "segment_sources": {
+    "stream": 0,
+    "final": 14,
+    "draft": 0
+  },
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 111.9,
+  "feed_wall_s": 112.0,
+  "time_to_first_text_s": 3.22,
+  "latency": {
+    "provisional_p50": 4.127,
+    "provisional_p90": 7.807,
+    "final_p50": 11.593,
+    "final_p90": 18.409,
+    "first_provisional_s": 1.717
+  },
+  "rtf": 0.961,
+  "decodes": 54,
+  "segment_end_to_final_p50": 9.141,
+  "segment_end_to_final_p90": 14.041,
+  "wer": 0.2846,
+  "cer": 0.1855,
+  "segments": 14,
+  "segment_languages": {
+    "vi": 14
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.221,
+  "translation_latency_p90": 0.444,
+  "translations": 14,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1743,
+  "avg_cpu_pct": 459.2,
+  "errors": 0,
+  "sample_hyp": "Lúc đầu trang phục chịu ảnh hưởng năng nề của nền văn hóa, bí xan tin ở phía đông. Điều lệ cần có sự nhất chí từ các các ban trước khi sửa đổi và các ban xem nhạc chính nguyên trung ương đến mức, đại diện ban thường xuyên vắng mạng. Bạn báo cáo mở đầu bằng biện hộ châu cục, chân lượng mở và tạo lập sự đồng thận của Hoa Kỳ về chính sách đó với Trung Đông. Nó sử dụng công nghệ vệ tinh cơ sở trái ngư",
+  "sample_translations": [
+    "Clothes were initially influenced by the power of culture, the mystery of the East.",
+    "The rules required unity from the departments before the modifications and so much so that their central band members, who regularly stood out of the picture, were so unreachable.",
+    "You start with the European defense, open legs and create U.S. kidneys on that policy with the Middle East."
+  ]
+}

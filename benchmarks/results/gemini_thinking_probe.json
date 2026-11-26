@@ -1,0 +1,54 @@
+{
+ "minimal": {
+  "latencies": [
+   4.82,
+   3.43,
+   1.78
+  ],
+  "median": 3.43,
+  "thinking_tokens": [
+   null,
+   null,
+   null
+  ],
+  "errors": [
+   "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+   "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+  ]
+ },
+ "low": {
+  "latencies": [
+   2.3,
+   2.72,
+   4.51,
+   5.79,
+   5.36
+  ],
+  "median": 4.51,
+  "thinking_tokens": [
+   118,
+   116,
+   109,
+   116,
+   108
+  ],
+  "errors": []
+ },
+ "None": {
+  "latencies": [
+   2.39,
+   2.47,
+   7.44
+  ],
+  "median": 2.47,
+  "thinking_tokens": [
+   null,
+   null,
+   null
+  ],
+  "errors": [
+   "ReadTimeout",
+   "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+  ]
+ }
+}

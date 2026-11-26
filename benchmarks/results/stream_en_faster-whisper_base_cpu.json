@@ -1,0 +1,54 @@
+{
+  "scenario": "en",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "en",
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 88.8,
+  "feed_wall_s": 88.8,
+  "time_to_first_text_s": 4.61,
+  "latency": {
+    "provisional_p50": 3.448,
+    "provisional_p90": 6.019,
+    "final_p50": 5.461,
+    "final_p90": 9.061,
+    "first_provisional_s": 3.508
+  },
+  "rtf": 0.936,
+  "decodes": 39,
+  "wer": 0.1163,
+  "cer": 0.1118,
+  "segments": 8,
+  "segment_languages": {
+    "en": 8
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.285,
+  "translation_latency_p90": 0.385,
+  "translations": 8,
+  "previews_dropped": 0,
+  "peak_rss_mb": 528,
+  "avg_cpu_pct": 388.6,
+  "errors": 0,
+  "sample_hyp": "As soon as you get out of the current, back is no more difficult than normally. Local authorities are warning residents in of the plant to stay indoors, turn off air conditioners and not to drink tap water. However, most signs are indicated only in cattlen because it is established by law as the first official language. Although, the house when the car impacted it, none of them were hurt. These th",
+  "sample_translations": [
+    "Ngay khi bạn ra khỏi dòng chảy, trở lại không khó khăn hơn bình thường.",
+    "Chính quyền địa phương cảnh báo cư dân trong nhà máy phải ở trong nhà, tắt điều hòa và không được uống nước vòi.",
+    "Tuy nhiên, hầu hết các dấu hiệu chỉ được thấy trong đàn bò vì luật pháp xác định nó là ngôn ngữ chính thức đầu tiên."
+  ]
+}

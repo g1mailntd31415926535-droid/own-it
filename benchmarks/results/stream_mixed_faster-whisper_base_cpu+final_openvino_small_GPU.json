@@ -1,0 +1,76 @@
+{
+  "scenario": "mixed",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "auto",
+  "final_asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "final_pass": {
+    "done": 10,
+    "fallbacks": 0,
+    "backlog": 0,
+    "rtf": 0.241
+  },
+  "segment_sources": {
+    "stream": 0,
+    "final": 12,
+    "draft": 0
+  },
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 87.0,
+  "feed_wall_s": 87.1,
+  "time_to_first_text_s": 3.34,
+  "latency": {
+    "provisional_p50": 5.38,
+    "provisional_p90": 8.725,
+    "final_p50": 11.465,
+    "final_p90": 16.121,
+    "first_provisional_s": 2.939
+  },
+  "rtf": 0.649,
+  "decodes": 27,
+  "segment_end_to_final_p50": 8.219,
+  "segment_end_to_final_p90": 11.465,
+  "wer": 0.1398,
+  "cer": 0.0703,
+  "segments": 12,
+  "segment_languages": {
+    "en": 5,
+    "vi": 7
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.191,
+  "translation_latency_p90": 0.303,
+  "translations": 11,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1632,
+  "avg_cpu_pct": 413.8,
+  "errors": 0,
+  "sample_hyp": "A satellite phone is not generally a replacement for a mobile phone, as you have to be outdoors with clear line of sight to the satellite to make a phone call. Những lý thiết này gợi ý rằng có người có một số nhu cầu và hoặc em muốn nhắc định được tiếp thu từ bên ngoài khi họ trưởng thành. Some reports put the official death toll at 8 and official reports confirmed that up to 30 were injured, but ",
+  "sample_translations": [
+    "Thường thì điện thoại vệ tinh không phải là phương tiện thay thế cho điện thoại di động, vì bạn phải ra ngoài trời với tầm nhìn rõ ràng đến vệ tinh để gọi điện thoại.",
+    "These reasonings suggest that some people have certain needs and that they want to remind them of what they will take from outside as adults.",
+    "Một số báo cáo cho biết số người chết lúc 8 giờ và các bản báo cáo chính thức đã xác nhận rằng có đến 30 người bị thương, nhưng con số cuối cùng vẫn chưa được biết."
+  ]
+}

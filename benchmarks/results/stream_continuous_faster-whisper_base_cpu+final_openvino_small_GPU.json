@@ -1,0 +1,76 @@
+{
+  "scenario": "continuous",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "auto",
+  "final_asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "final_pass": {
+    "done": 21,
+    "fallbacks": 0,
+    "backlog": 0,
+    "rtf": 0.243
+  },
+  "segment_sources": {
+    "stream": 0,
+    "final": 22,
+    "draft": 0
+  },
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 188.5,
+  "feed_wall_s": 188.5,
+  "time_to_first_text_s": 2.79,
+  "latency": {
+    "provisional_p50": 5.566,
+    "provisional_p90": 8.657,
+    "final_p50": 11.577,
+    "final_p90": 15.968,
+    "first_provisional_s": 1.891
+  },
+  "rtf": 0.664,
+  "decodes": 62,
+  "segment_end_to_final_p50": 7.991,
+  "segment_end_to_final_p90": 12.288,
+  "wer": 0.2467,
+  "cer": 0.1348,
+  "segments": 22,
+  "segment_languages": {
+    "en": 11,
+    "vi": 11
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.232,
+  "translation_latency_p90": 0.28,
+  "translations": 22,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1561,
+  "avg_cpu_pct": 414.6,
+  "errors": 0,
+  "sample_hyp": "Một số loài đậm vật như vôi và hỗ cầu cổ, thường hay để gàng xe và chỉ với các nhung cầu bình thường, chúng ta cũng sẽ. Quên xác một cách dễ dàng. When you call someone who is thousands of miles away, you're using a satellite. Điện thoại VTIN nói chung không phải là sự thế thế cho điện thoại di động, vì bạn phải ở ngoài trời và có tầm nhìn thông thoáng thẳng đến VTIN thì mới sử dụng được. Now wide",
+  "sample_translations": [
+    "Some of these are as big as lime and ancient demand, often to be neat and only with normal viriles, we will.",
+    "Forget about the body easily.",
+    "Khi bạn gọi cho ai đó cách xa hàng ngàn dặm, bạn đang sử dụng vệ tinh."
+  ]
+}

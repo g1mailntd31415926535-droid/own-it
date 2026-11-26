@@ -1,0 +1,54 @@
+{
+  "scenario": "vi",
+  "asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "vi",
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 111.9,
+  "feed_wall_s": 112.0,
+  "time_to_first_text_s": 3.87,
+  "latency": {
+    "provisional_p50": 5.506,
+    "provisional_p90": 9.015,
+    "final_p50": 9.432,
+    "final_p90": 11.568,
+    "first_provisional_s": 2.965
+  },
+  "rtf": 0.985,
+  "decodes": 37,
+  "wer": 0.4427,
+  "cer": 0.306,
+  "segments": 13,
+  "segment_languages": {
+    "vi": 13
+  },
+  "duplicate_trigram_excess": 48,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.357,
+  "translation_latency_p90": 0.625,
+  "translations": 13,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1506,
+  "avg_cpu_pct": 177.6,
+  "errors": 0,
+  "sample_hyp": "Lúc đầu trang phục chịu ảnh hưởng năng nề của đại diện bán pháp đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đoàn đ Bạn báo cáo mở đầu bằng biện hộ châu cục, chân lượng mở và tạo lập sự đồng thận",
+  "sample_translations": [
+    "The clothes were initially under the power of the legislative representative of the regiment's regimental union.",
+    "The unions of the regiments, the regiments of the regiments, the unions.",
+    "You start with the European defense, open legs, and create U.S. kidneys on hand-to-hand for the Middle East."
+  ]
+}

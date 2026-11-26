@@ -1,0 +1,102 @@
+[
+ {
+  "model": "gemini-3.6-flash",
+  "run": 1,
+  "error": "Gemini server error 503"
+ },
+ {
+  "model": "gemini-3.6-flash",
+  "run": 2,
+  "error": "Gemini server error 503"
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "latency_s": 4.33,
+  "metrics": {
+   "wall_s": 4.33,
+   "ttft_s": null,
+   "prompt_tokens": 64,
+   "gen_tokens": 61,
+   "thinking_tokens": null
+  },
+  "text": "{\n  \"verdict\": \"incorrect\",\n  \"why\": \"Overfitting occurs when a model is too complex, not too simple; adding layers makes it worse.\",\n  \"question\": \"What is the term for when a model is too simple to learn the underlying pattern?\"\n}"
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 2,
+  "error": "Gemini network error: ReadTimeout"
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "latency_s": 2.94,
+  "metrics": {
+   "wall_s": 2.94,
+   "ttft_s": null,
+   "prompt_tokens": 64,
+   "gen_tokens": 56,
+   "thinking_tokens": null
+  },
+  "text": "{\n  \"verdict\": \"incorrect\",\n  \"why\": \"Overfitting happens when a model is too complex, not too simple.\",\n  \"question\": \"What is the term for when a model is too simple to capture the underlying data patterns?\"\n}"
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "latency_s": 4.28,
+  "metrics": {
+   "wall_s": 4.28,
+   "ttft_s": null,
+   "prompt_tokens": 64,
+   "gen_tokens": 58,
+   "thinking_tokens": 193
+  },
+  "text": "{\n  \"verdict\": \"incorrect\",\n  \"why\": \"Overfitting happens when a model is too complex, not simple. Adding layers increases complexity.\",\n  \"question\": \"What term describes the opposite problem where a model is too simple to capture patterns?\"\n}"
+ },
+ {
+  "model": "gemini-3.1-flash-lite",
+  "run": 1,
+  "latency_s": 1.51,
+  "metrics": {
+   "wall_s": 1.51,
+   "ttft_s": null,
+   "prompt_tokens": 64,
+   "gen_tokens": 71,
+   "thinking_tokens": 115
+  },
+  "text": "{\n  \"verdict\": \"incorrect\",\n  \"why\": \"Overfitting occurs when a model is too complex, not simple. Adding layers usually increases complexity, worsening overfitting.\",\n  \"question\": \"If a model is too simple and fails to capture patterns, what is that problem called, and how do you fix it?\"\n}"
+ },
+ {
+  "model": "gemini-3.1-flash-lite",
+  "run": 2,
+  "latency_s": 1.67,
+  "metrics": {
+   "wall_s": 1.67,
+   "ttft_s": null,
+   "prompt_tokens": 64,
+   "gen_tokens": 60,
+   "thinking_tokens": 130
+  },
+  "text": "{\n  \"verdict\": \"incorrect\",\n  \"why\": \"Overfitting occurs when models are too complex; adding layers usually increases complexity and worsens overfitting.\",\n  \"question\": \"What is the term for when a model is too simple and fails to capture underlying patterns?\"\n}"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "run": 1,
+  "error": "Gemini error 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Int"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "run": 2,
+  "error": "Gemini error 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Int"
+ },
+ {
+  "model": "gemini-3.7-flash",
+  "run": 1,
+  "error": "Gemini server error 503"
+ },
+ {
+  "model": "gemini-3.7-flash",
+  "run": 2,
+  "error": "Gemini server error 503"
+ }
+]

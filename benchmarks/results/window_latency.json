@@ -1,0 +1,130 @@
+[
+  {
+    "engine": "faster-whisper",
+    "model": "small",
+    "device": "cpu",
+    "window_s": 2,
+    "decode_mean_s": 5.364,
+    "decode_max_s": 5.607
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "small",
+    "device": "cpu",
+    "window_s": 4,
+    "decode_mean_s": 5.514,
+    "decode_max_s": 6.027
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "small",
+    "device": "cpu",
+    "window_s": 6,
+    "decode_mean_s": 2.794,
+    "decode_max_s": 3.143
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "small",
+    "device": "cpu",
+    "window_s": 10,
+    "decode_mean_s": 4.378,
+    "decode_max_s": 5.892
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "CPU",
+    "window_s": 2,
+    "decode_mean_s": 2.545,
+    "decode_max_s": 2.805
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "CPU",
+    "window_s": 4,
+    "decode_mean_s": 3.133,
+    "decode_max_s": 3.312
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "CPU",
+    "window_s": 6,
+    "decode_mean_s": 3.684,
+    "decode_max_s": 4.102
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "CPU",
+    "window_s": 10,
+    "decode_mean_s": 3.716,
+    "decode_max_s": 4.82
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "window_s": 2,
+    "decode_mean_s": 1.413,
+    "decode_max_s": 1.693
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "window_s": 4,
+    "decode_mean_s": 1.975,
+    "decode_max_s": 2.389
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "window_s": 6,
+    "decode_mean_s": 2.373,
+    "decode_max_s": 2.966
+  },
+  {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "window_s": 10,
+    "decode_mean_s": 3.179,
+    "decode_max_s": 4.375
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "window_s": 2,
+    "decode_mean_s": 2.749,
+    "decode_max_s": 7.786
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "window_s": 4,
+    "decode_mean_s": 1.855,
+    "decode_max_s": 1.966
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "window_s": 6,
+    "decode_mean_s": 1.927,
+    "decode_max_s": 2.129
+  },
+  {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "window_s": 10,
+    "decode_mean_s": 2.078,
+    "decode_max_s": 2.283
+  }
+]

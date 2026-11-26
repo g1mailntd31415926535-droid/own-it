@@ -1,0 +1,157 @@
+{
+  "chat_hello_cold": {
+    "ttft_s": 4.53,
+    "total_s": 5.03,
+    "chars": 34,
+    "timing": {
+      "wall_s": 5.03,
+      "ttft_s": 4.53,
+      "load_s": 3.11,
+      "prompt_tokens": 127,
+      "prompt_s": 1.4,
+      "gen_tokens": 10,
+      "gen_s": 0.5,
+      "tok_per_s": 20.0
+    },
+    "provider": "ollama"
+  },
+  "chat_hello_warm": {
+    "ttft_s": 0.07,
+    "total_s": 0.57,
+    "chars": 34,
+    "timing": {
+      "wall_s": 0.57,
+      "ttft_s": 0.07,
+      "load_s": 0.0,
+      "prompt_tokens": 127,
+      "prompt_s": 0.06,
+      "gen_tokens": 10,
+      "gen_s": 0.5,
+      "tok_per_s": 20.0
+    },
+    "provider": "ollama"
+  },
+  "chat_hello_with_transcript": {
+    "ttft_s": 0.08,
+    "total_s": 0.59,
+    "chars": 34,
+    "timing": {
+      "wall_s": 0.59,
+      "ttft_s": 0.08,
+      "load_s": 0.01,
+      "prompt_tokens": 127,
+      "prompt_s": 0.06,
+      "gen_tokens": 10,
+      "gen_s": 0.51,
+      "tok_per_s": 19.6
+    },
+    "provider": "ollama"
+  },
+  "chat_about_recording": {
+    "ttft_s": 2.97,
+    "total_s": 4.76,
+    "chars": 149,
+    "timing": {
+      "wall_s": 4.76,
+      "ttft_s": 2.97,
+      "load_s": 0.0,
+      "prompt_tokens": 381,
+      "prompt_s": 2.96,
+      "gen_tokens": 28,
+      "gen_s": 1.78,
+      "tok_per_s": 15.7
+    },
+    "provider": "ollama"
+  },
+  "plan_during_presentation": {
+    "total_s": 11.75,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 11.75,
+    "timing": {
+      "wall_s": 11.75,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 271,
+      "prompt_s": 3.9,
+      "gen_tokens": 99,
+      "gen_s": 7.81,
+      "tok_per_s": 12.7
+    },
+    "queue_s": 0.0,
+    "plan": {
+      "claims": [
+        "A model with high training accuracy is always overfitting."
+      ],
+      "misconceptions": [
+        "A model with high training accuracy is always overfitting"
+      ],
+      "gaps": [
+        "Simplification of the model and cross-validation as ways to reduce overfitting not fully explained"
+      ],
+      "objectives": [
+        "Test understanding of when a model is overfitting",
+        "Test understanding of regularization's role",
+        "Test understanding of model simplification and cross-validation",
+        "Test understanding of the limitations of generalizing from training accuracy"
+      ]
+    }
+  },
+  "defense_q1": {
+    "total_s": 15.43,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 15.43,
+    "timing": {
+      "wall_s": 15.43,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 556,
+      "prompt_s": 8.62,
+      "gen_tokens": 83,
+      "gen_s": 6.77,
+      "tok_per_s": 12.3
+    },
+    "queue_s": 0.0,
+    "retried": false,
+    "question": "Is a model with high training accuracy always overfitting? Explain your reasoning."
+  },
+  "defense_q2": {
+    "total_s": 18.19,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 9.03,
+    "timing": {
+      "wall_s": 9.03,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 604,
+      "prompt_s": 1.18,
+      "gen_tokens": 102,
+      "gen_s": 7.83,
+      "tok_per_s": 13.0
+    },
+    "queue_s": 0.0,
+    "similar_retry": true,
+    "retried": true,
+    "question": "Can a model with high training accuracy also have good performance on unseen data without being overfit, and under what conditions?"
+  },
+  "evaluation": {
+    "total_s": 80.76,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 80.29,
+    "timing": {
+      "wall_s": 80.29,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 633,
+      "prompt_s": 8.14,
+      "gen_tokens": 865,
+      "gen_s": 72.11,
+      "tok_per_s": 12.0
+    },
+    "queue_s": 0.0,
+    "overall": 97
+  }
+}

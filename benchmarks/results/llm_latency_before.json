@@ -1,0 +1,120 @@
+{
+  "chat_hello_cold": {
+    "ttft_s": 10.16,
+    "total_s": 10.69,
+    "chars": 34,
+    "timing": {
+      "wall_s": 10.69,
+      "ttft_s": 10.16,
+      "load_s": 6.68,
+      "prompt_tokens": 272,
+      "prompt_s": 3.46,
+      "gen_tokens": 10,
+      "gen_s": 0.53,
+      "tok_per_s": 18.9
+    },
+    "provider": "ollama"
+  },
+  "chat_hello_warm": {
+    "ttft_s": 0.09,
+    "total_s": 0.61,
+    "chars": 34,
+    "timing": {
+      "wall_s": 0.61,
+      "ttft_s": 0.09,
+      "load_s": 0.01,
+      "prompt_tokens": 272,
+      "prompt_s": 0.07,
+      "gen_tokens": 10,
+      "gen_s": 0.52,
+      "tok_per_s": 19.3
+    },
+    "provider": "ollama"
+  },
+  "chat_hello_with_transcript": {
+    "ttft_s": 9.51,
+    "total_s": 10.09,
+    "chars": 34,
+    "timing": {
+      "wall_s": 10.09,
+      "ttft_s": 9.51,
+      "load_s": 0.01,
+      "prompt_tokens": 964,
+      "prompt_s": 9.5,
+      "gen_tokens": 10,
+      "gen_s": 0.57,
+      "tok_per_s": 17.4
+    },
+    "provider": "ollama"
+  },
+  "chat_about_recording": {
+    "ttft_s": 0.39,
+    "total_s": 2.55,
+    "chars": 186,
+    "timing": {
+      "wall_s": 2.55,
+      "ttft_s": 0.39,
+      "load_s": 0.01,
+      "prompt_tokens": 973,
+      "prompt_s": 0.37,
+      "gen_tokens": 34,
+      "gen_s": 2.17,
+      "tok_per_s": 15.7
+    },
+    "provider": "ollama"
+  },
+  "defense_q1": {
+    "total_s": 11.97,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 11.96,
+    "timing": {
+      "wall_s": 11.96,
+      "ttft_s": null,
+      "load_s": 0.0,
+      "prompt_tokens": 518,
+      "prompt_s": 6.66,
+      "gen_tokens": 85,
+      "gen_s": 5.27,
+      "tok_per_s": 16.1
+    },
+    "queue_s": 0.0,
+    "question": "Does a model with high training accuracy always indicate overfitting, or are there exceptions?"
+  },
+  "defense_q2": {
+    "total_s": 7.92,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 7.92,
+    "timing": {
+      "wall_s": 7.92,
+      "ttft_s": null,
+      "load_s": 0.0,
+      "prompt_tokens": 564,
+      "prompt_s": 0.96,
+      "gen_tokens": 110,
+      "gen_s": 6.94,
+      "tok_per_s": 15.9
+    },
+    "queue_s": 0.0,
+    "question": "Can a model with high training accuracy never be overfitting, and does regularization always improve every model’s accuracy?"
+  },
+  "evaluation": {
+    "total_s": 70.21,
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "latency_s": 70.09,
+    "timing": {
+      "wall_s": 70.09,
+      "ttft_s": null,
+      "load_s": 0.01,
+      "prompt_tokens": 1221,
+      "prompt_s": 15.83,
+      "gen_tokens": 688,
+      "gen_s": 54.21,
+      "tok_per_s": 12.7
+    },
+    "queue_s": 0.0,
+    "overall": null
+  }
+}

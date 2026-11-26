@@ -1,0 +1,54 @@
+{
+  "scenario": "vi",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "vi",
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 111.9,
+  "feed_wall_s": 112.0,
+  "time_to_first_text_s": 5.24,
+  "latency": {
+    "provisional_p50": 5.093,
+    "provisional_p90": 12.338,
+    "final_p50": 7.793,
+    "final_p90": 17.285,
+    "first_provisional_s": 3.838
+  },
+  "rtf": 0.964,
+  "decodes": 41,
+  "wer": 0.5296,
+  "cer": 0.322,
+  "segments": 11,
+  "segment_languages": {
+    "vi": 11
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.373,
+  "translation_latency_p90": 0.576,
+  "translations": 10,
+  "previews_dropped": 0,
+  "peak_rss_mb": 521,
+  "avg_cpu_pct": 387.3,
+  "errors": 0,
+  "sample_hyp": "Lúc nào trong phục chữ An Hưởng đang nèc có nền văn hóa, Bí Xanh Tiên, A Phí Đâm. Điều lời con có sự từ tất cả các mang, sữa đổi và trách mang xem nhẹ chính quyền Trung Nguyen Đân Mất, Đại diện mang thường xuyên vắng mạng. Bạn bao cao, mở đầu bằng lại biến hỏa châu cục. Chân lượng mở và tạo lập sử đồng tượng của hòa kỳ về chính sách đối với Trung Đông. Nó sẽ dụng công nghệ về tên cơ sợ trái ngược ",
+  "sample_translations": [
+    "There's a culture, Blue, P.A. in uniform.",
+    "What you have is from all your bearings, milk and blame for slighting the loss of Chinese government, the constant absence of representatives.",
+    "You're high, you start again to turn the woodland."
+  ]
+}

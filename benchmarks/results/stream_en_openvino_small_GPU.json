@@ -1,0 +1,54 @@
+{
+  "scenario": "en",
+  "asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "en",
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 88.8,
+  "feed_wall_s": 88.8,
+  "time_to_first_text_s": 2.57,
+  "latency": {
+    "provisional_p50": 2.558,
+    "provisional_p90": 3.928,
+    "final_p50": 4.935,
+    "final_p90": 8.153,
+    "first_provisional_s": 2.066
+  },
+  "rtf": 0.894,
+  "decodes": 44,
+  "wer": 0.0756,
+  "cer": 0.0667,
+  "segments": 8,
+  "segment_languages": {
+    "en": 8
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.352,
+  "translation_latency_p90": 0.528,
+  "translations": 7,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1504,
+  "avg_cpu_pct": 95.9,
+  "errors": 0,
+  "sample_hyp": "As soon as you get out of the current, back is no more difficult than normally. Local are warning residents in the vicinity of the plant to stay indoors, turn off air conditioners, and not to drink tap water. However, most signs are indicated only in Katelyn because it is established by law as the first official language. Although free people were inside the house when the car impacted it, none of",
+  "sample_translations": [
+    "Ngay khi bạn ra khỏi dòng chảy, trở lại không khó khăn hơn bình thường.",
+    "Người dân địa phương được cảnh báo là phải ở trong nhà, tắt máy điều hòa và không được uống nước vòi.",
+    "Tuy nhiên, phần lớn các dấu hiệu chỉ được thấy trong tiếng Katelyn vì nó được thiết lập theo luật pháp là ngôn ngữ chính thức đầu tiên."
+  ]
+}

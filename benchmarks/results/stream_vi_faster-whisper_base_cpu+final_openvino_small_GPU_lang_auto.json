@@ -1,0 +1,75 @@
+{
+  "scenario": "vi",
+  "asr": {
+    "engine": "faster-whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "language_mode": "auto",
+  "final_asr": {
+    "engine": "openvino",
+    "model": "small",
+    "device": "GPU",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 1
+  },
+  "final_pass": {
+    "done": 11,
+    "fallbacks": 0,
+    "backlog": 0,
+    "rtf": 0.252
+  },
+  "segment_sources": {
+    "stream": 0,
+    "final": 12,
+    "draft": 0
+  },
+  "translation": {
+    "enabled": true,
+    "mode": "auto",
+    "backend": "opus-mt",
+    "intra_threads": 2,
+    "preview": true
+  },
+  "audio_s": 111.9,
+  "feed_wall_s": 112.0,
+  "time_to_first_text_s": 4.96,
+  "latency": {
+    "provisional_p50": 6.905,
+    "provisional_p90": 10.734,
+    "final_p50": 14.027,
+    "final_p90": 18.663,
+    "first_provisional_s": 3.464
+  },
+  "rtf": 0.623,
+  "decodes": 27,
+  "segment_end_to_final_p50": 10.478,
+  "segment_end_to_final_p90": 14.062,
+  "wer": 0.4032,
+  "cer": 0.2855,
+  "segments": 12,
+  "segment_languages": {
+    "vi": 12
+  },
+  "duplicate_trigram_excess": 0,
+  "duplicates_dropped_by_manager": 0,
+  "dropped_audio_s": 0.0,
+  "dropped_frames": 0,
+  "translation_latency_p50": 0.203,
+  "translation_latency_p90": 0.426,
+  "translations": 12,
+  "previews_dropped": 0,
+  "peak_rss_mb": 1755,
+  "avg_cpu_pct": 424.7,
+  "errors": 0,
+  "sample_hyp": "Lúc đầu trang phục chịu ảnh hưởng năng nề của nền văn hóa, bí xan tin ở phía đông. Điều lệ cần có sự nhất chí từ các các ban trước khi sửa đổi và các ban xem nhạc chính nguyên Trung ương đến mức, đại diện ban thường xuyên vắng mạng. Bạn báo cáo mở đầu bằng biện hộ châu cục. Chân lượng mở và tạo lập sự đồng thận của Hoa Kỳ về chính xét đối với Trung Đông. Này nắm thật của Majorca cũng giống như nhữ",
+  "sample_translations": [
+    "Clothes were initially influenced by the power of culture, the mystery of the East.",
+    "The rules required unity from the departments before the modifications and the departments saw the original music so much that representatives of the department were often absent.",
+    "You report starting with the European defense."
+  ]
+}

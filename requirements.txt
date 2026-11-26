@@ -1,0 +1,25 @@
+# Runtime (speech engine + server). Versions verified on Windows 11 / Python 3.12.10, 2026-11-25.
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+onnxruntime==1.32.0
+openvino==2026.4.1
+openvino-genai==2026.4.1.0
+openvino-tokenizers==2026.4.1.0
+sentencepiece==0.2.3
+numpy==2.5.5
+soundfile==0.14.0
+huggingface_hub==2.4.0
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+websockets==17.4
+psutil==7.2.2
+sounddevice==0.5.6
+kokoro-onnx==0.6.1          # optional local examiner voice (Apache-2.0; uses espeak-ng, GPL-3.0)
+requests==2.34.2            # LLM provider HTTP client
+pydantic==2.14.4            # LLM output schemas
+# Benchmarks / tests
+jiwer==4.0.0
+sacrebleu==2.6.0
+pytest==9.2.0
+py-cpuinfo==9.0.0
+pywhispercpp==1.5.1

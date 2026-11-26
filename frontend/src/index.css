@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/* Own It — visual identity: warm paper, warm ink, bronze accent (shared with the challenge reel). */
+@theme {
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --color-canvas: #f7f5f1;
+  --color-paper: #ffffff;
+  --color-side: #f1eee8;
+  --color-ink: #1b1916;
+  --color-ink-2: #45403a;
+  --color-mute: #7a736b;
+  --color-faint: #aca59c;
+  --color-line: #e5e0d8;
+  --color-line-2: #eeeae3;
+  --color-wash: #f2efe9;
+  --color-accent: #8c6d3a;
+  --color-accent-soft: #f2eadb;
+  --color-gold: #a8864e;
+  --color-gold-2: #e9cf96;
+  --color-rec: #d4342c;
+  --color-ok: #2f7a4f;
+  --color-warn: #a86a12;
+  --shadow-soft: 0 1px 2px rgba(27, 25, 22, 0.04), 0 4px 16px -6px rgba(27, 25, 22, 0.08);
+  --shadow-lift: 0 2px 4px rgba(27, 25, 22, 0.04), 0 18px 40px -16px rgba(27, 25, 22, 0.18);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  font-size: 15px;
+  font-feature-settings: "cv11", "ss01", "ss03";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection {
+  background: var(--color-accent-soft);
+}
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--color-gold) 55%, transparent);
+  outline-offset: 2px;
+}
+.seg {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 60px;
+}
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #d9d3c9 transparent;
+}
+.kicker {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-mute);
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; transform: none; }
+}
+.fade-in {
+  animation: fade-in 200ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.page-in {
+  animation: page-in 260ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.rec-dot {
+  animation: pulse-dot 1.4s ease-in-out infinite;
+}
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #efebe4 25%, #f6f3ee 37%, #efebe4 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 8px;
+}
+@keyframes caret {
+  50% { opacity: 0; }
+}
+.caret::after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: var(--color-gold);
+  animation: caret 1s steps(1) infinite;
+}
+/* markdown in chat */
+.md { line-height: 1.65; }
+.md > * + * { margin-top: 0.6em; }
+.md ul { list-style: disc; padding-left: 1.2em; }
+.md ol { list-style: decimal; padding-left: 1.3em; }
+.md li + li { margin-top: 0.2em; }
+.md h1, .md h2, .md h3 { font-weight: 600; letter-spacing: -0.01em; }
+.md h1 { font-size: 1.15em; } .md h2 { font-size: 1.08em; } .md h3 { font-size: 1em; }
+.md code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 0.88em; background: var(--color-wash); padding: 0.1em 0.35em; border-radius: 5px; }
+.md pre { background: #1d1b18; color: #f3efe7; padding: 12px 14px; border-radius: 12px; overflow-x: auto; font-size: 0.86em; line-height: 1.55; }
+.md pre code { background: transparent; padding: 0; color: inherit; }
+.md table { border-collapse: collapse; font-size: 0.92em; display: block; overflow-x: auto; }
+.md th, .md td { border-bottom: 1px solid var(--color-line); padding: 6px 10px; text-align: left; }
+.md th { font-weight: 600; color: var(--color-ink-2); }
+.md blockquote { border-left: 2px solid var(--color-gold); padding-left: 10px; color: var(--color-ink-2); }
+.md a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .fade-in, .page-in, .rec-dot, .skeleton, .caret::after { animation: none; }
+  * { transition-duration: 0ms !important; }
+}
